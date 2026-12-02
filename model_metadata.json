@@ -1,0 +1,24 @@
+{
+  "proyecto": "Servicio Web de Análisis de Sentimientos (NLP) - Computación en la Nube",
+  "dataset": {
+    "nombre": "Amazon Fine Food Reviews (Kaggle)",
+    "registros_balanceados": 6654,
+    "clases": [
+      "Negativo",
+      "Neutral",
+      "Positivo"
+    ]
+  },
+  "modelo": {
+    "algoritmo": "TfidfVectorizer + LogisticRegression",
+    "best_params": {
+      "clf__C": 2.0,
+      "tfidf__ngram_range": [
+        1,
+        2
+      ]
+    },
+    "accuracy_test": 0.6777,
+    "accuracy_nb_referencia": 0.6566
+  }
+}
