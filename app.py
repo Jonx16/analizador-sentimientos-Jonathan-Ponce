@@ -54,7 +54,7 @@ with st.sidebar:
     st.caption("Nota: El modelo fue entrenado con reseñas en inglés, por lo que obtiene mayor precisión con textos en ese idioma.")
 
 # Encabezado principal
-st.title("💬 Analizador de Sentimientos en la Nube")
+st.title("💬 Analizador de Sentimientos en la Nube - Jonathan Ponce")
 st.write(
     "Escribe o pega una reseña de producto para clasificar automáticamente su sentimiento "
     "(**Positivo**, **Neutral** o **Negativo**) junto con el nivel de confianza del modelo."
